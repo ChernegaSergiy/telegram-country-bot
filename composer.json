@@ -6,7 +6,7 @@
         "irazasyed/telegram-bot-sdk": "^3.0",
         "fyennyi/async-cache-php": "dev-main",
         "guzzlehttp/guzzle": "^7.0",
-        "symfony/cache": "^7.4",
+        "symfony/cache": "^8.1",
         "monolog/monolog": "^2.11",
         "loilo/fuse": "^7.1"
     },

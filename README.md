@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # Telegram Country Bot
 
 A Telegram bot for searching countries via inline queries. It uses fuzzy search, asynchronous caching with `fyennyi/async-cache-php`, and structured logging with Monolog.

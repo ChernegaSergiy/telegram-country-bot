@@ -7,7 +7,7 @@
         "fyennyi/async-cache-php": "dev-main",
         "guzzlehttp/guzzle": "^7.0",
         "symfony/cache": "^8.1",
-        "monolog/monolog": "^2.11",
+        "monolog/monolog": "^3.13",
         "loilo/fuse": "^7.1"
     },
     "autoload": {

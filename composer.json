@@ -1,6 +1,6 @@
 {
     "name": "chernegasergiy/telegram-country-bot",
-    "description": "Classic Telegram Country Bot",
+    "description": "A Telegram bot for inline country searches with fuzzy name matching, flags, capitals, population data and map links.",
     "type": "project",
     "require": {
         "irazasyed/telegram-bot-sdk": "^3.0",

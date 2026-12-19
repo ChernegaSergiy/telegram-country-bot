@@ -2,6 +2,7 @@
     "name": "chernegasergiy/telegram-country-bot",
     "description": "A Telegram bot for inline country searches with fuzzy name matching, flags, capitals, population data and map links.",
     "type": "project",
+    "license": "LicenseRef-CSSM-Unlimited-2.0",
     "authors": [
         {
             "name": "Serhii Cherneha",

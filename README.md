@@ -2,6 +2,10 @@
 
 # Telegram Country Bot
 
+[![Latest Stable Version](https://img.shields.io/packagist/v/chernegasergiy/telegram-country-bot.svg?label=Packagist&logo=packagist)](https://packagist.org/packages/chernegasergiy/telegram-country-bot)
+[![Total Downloads](https://img.shields.io/packagist/dt/chernegasergiy/telegram-country-bot.svg?label=Downloads&logo=packagist)](https://packagist.org/packages/chernegasergiy/telegram-country-bot)
+[![License](https://img.shields.io/packagist/l/chernegasergiy/telegram-country-bot.svg?label=Licence&logo=open-source-initiative)](https://packagist.org/packages/chernegasergiy/telegram-country-bot)
+
 A Telegram bot for searching countries via inline queries. It uses fuzzy search, asynchronous caching with `fyennyi/async-cache-php`, and structured logging with Monolog.
 
 ## Features
